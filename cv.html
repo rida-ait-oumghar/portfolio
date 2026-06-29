@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية | الملف التراكمي الرقمي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800;900&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo-crmef.png" alt="CRMEF" class="navbar-logo-img">
+                <div>
+                    <span>ملفي التراكمي</span>
+                    <div class="navbar-sub">CRMEF Marrakech-Safi</div>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+                <span class="theme-icon-dark">&#9790;</span>
+                <span class="theme-icon-light">&#9728;</span>
+            </button>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="cv.html" class="active">السيرة الذاتية</a></li>
+                <li><a href="motivation.html">رسالة التحفيز</a></li>
+                <li><a href="modules.html">التحليل التركيبي</a></li>
+                <li><a href="practice.html">التداريب الميدانية</a></li>
+                <li><a href="creativity.html">التجارب والإبداعات</a></li>
+                <li><a href="project.html">المشروع الشخصي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<main class="main-content">
+    <div class="section-header">
+        <div class="section-icon">&#x1F464;</div>
+        <h2>السيرة الذاتية</h2>
+    </div>
+
+    <div class="grid grid-2">
+        <!-- المعلومات الشخصية -->
+        <div class="card reveal">
+            <div class="card-title">المعلومات الشخصية</div>
+            <div style="display:flex; flex-direction:column; gap:12px; margin-top:1rem;">
+                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #f8fafc;">
+                    <span style="color:var(--text-muted);">الاسم الكامل</span>
+                    <span style="font-weight:600;">رضا أيت امغار</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #f8fafc;">
+                    <span style="color:var(--text-muted);">تاريخ الازدياد</span>
+                    <span style="font-weight:600;">02 نونبر 2001</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #f8fafc;">
+                    <span style="color:var(--text-muted);">مكان الازدياد</span>
+                    <span style="font-weight:600;">سعادة مراكش</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #f8fafc;">
+                    <span style="color:var(--text-muted);">الحالة العائلية</span>
+                    <span style="font-weight:600;">عازب</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #f8fafc;">
+                    <span style="color:var(--text-muted);">العنوان</span>
+                    <span style="font-weight:600;">ج. ثلاث نيعقوب &mdash; إقليم الحوز، مراكش</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #f8fafc;">
+                    <span style="color:var(--text-muted);">الهاتف</span>
+                    <span style="font-weight:600;">+212 712 7768</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding:10px 0;">
+                    <span style="color:var(--text-muted);">البريد الإلكتروني</span>
+                    <span style="font-weight:600;">rida.aitoum@gmail.com</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- معلومات التكوين -->
+        <div class="card reveal">
+            <div class="card-title">معلومات التكوين</div>
+            <div style="display:flex; flex-direction:column; gap:16px; margin-top:1rem;">
+                <div style="text-align:center; padding:1.5rem; background:rgba(255,255,255,0.02); border-radius:var(--radius);">
+                    <div style="font-size:2.2rem; margin-bottom:8px;">&#x1F3EB;</div>
+                    <div style="font-weight:600;">المركز الجهوي</div>
+                    <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">لمهن التربية والتكوين &mdash; مراكش آسفي</div>
+                    <div style="font-size:0.82rem; color:var(--text-dim); margin-top:4px;">ملحقة المشور | فوج 4</div>
+                </div>
+                <div style="text-align:center; padding:1.5rem; background:rgba(255,255,255,0.02); border-radius:var(--radius);">
+                    <div style="font-size:2.2rem; margin-bottom:8px;">&#x1F4C5;</div>
+                    <div style="font-weight:600;">الموسم التكويني 2025 &mdash; 2026</div>
+                    <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">سلك تأهيل أطر هيئة التدريس</div>
+                    <div style="font-size:0.82rem; color:var(--text-dim); margin-top:4px;">مسلك التعليم الابتدائي &mdash; تخصص المزدوج</div>
+                </div>
+                <div style="text-align:center; padding:1.5rem; background:rgba(255,255,255,0.02); border-radius:var(--radius);">
+                    <div style="font-size:2.2rem; margin-bottom:8px;">&#x1F4CB;</div>
+                    <div style="font-weight:600;">التأطير</div>
+                    <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">الأستاذ الحسن ادوعزيز</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- المسار الأكاديمي -->
+    <div class="card reveal" style="margin-top:1.5rem;">
+        <div class="card-title">التكوينات والدبلومات</div>
+        <div class="timeline" style="margin-top:1rem;">
+            <div class="timeline-item">
+                <div class="timeline-date">2024 &mdash; 2026</div>
+                <p style="font-weight:600;">طالب متدرب بالمركز الجهوي لمهن التربية والتكوين مراكش آسفي</p>
+                <p style="font-size:0.85rem; color:var(--text-muted);">سلك تأهيل أطر هيئة التدريس &mdash; مسلك التعليم الابتدائي (تخصص المزدوج)</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2021 &mdash; 2022</div>
+                <p style="font-weight:600;">الإجازة المهنية في الطاقات المتجددة &mdash; ميزة جيد</p>
+                <p style="font-size:0.85rem; color:var(--text-muted);">الكلية متعددة التخصصات &mdash; بني ملال</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2019 &mdash; 2021</div>
+                <p style="font-weight:600;">الديبلوم الجامعي للتكنولوجيا في الهندسة الكهربائية &mdash; ميزة جيد</p>
+                <p style="font-size:0.85rem; color:var(--text-muted);">المدرسة العليا للتكنولوجيا &mdash; أكادير</p>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-date">2019</div>
+                <p style="font-weight:600;">البكالوريا في العلوم والتكنولوجيات الكهربائية &mdash; ميزة جيد</p>
+                <p style="font-size:0.85rem; color:var(--text-muted);">ثانوية محمد السادس التقنية</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- التجارب المهنية -->
+    <div class="card reveal" style="margin-top:1.5rem;">
+        <div class="card-title">التجارب المهنية والتطوعية</div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+            <div class="module-item">
+                <h4>كاتب بجمعية اهاشي للتنمية والمحافظة على البيئة</h4>
+                <p>إعداد التقارير والوثائق الإدارية &bull; المساهمة في تنظيم حملات جمع التبرعات &bull; المشاركة في الدعم التربوي بعد زلزال الحوز</p>
+                <span class="badge badge-primary" style="margin-top:8px;">2021 &mdash; الآن | جماعة ثلاث نيعقوب، الحوز</span>
+            </div>
+            <div class="module-item">
+                <h4>كهربائي مؤهل &mdash; شركة GIDNA</h4>
+                <p>العمل ضمن فريق وتنفيذ المهام بدقة &bull; تطوير مهارات التواصل والانضباط المهني</p>
+                <span class="badge badge-primary" style="margin-top:8px;">2024 &mdash; 2025 | الدار البيضاء</span>
+            </div>
+            <div class="module-item">
+                <h4>مسؤول مخزن (تقني) &mdash; شركة M&M Solar</h4>
+                <p>تنظيم المخزون وتدبير المعدات &bull; تعزيز مهارات التنظيم وتحمل المسؤولية</p>
+                <span class="badge badge-primary" style="margin-top:8px;">2022 &mdash; 2023 | الدار البيضاء</span>
+            </div>
+            <div class="module-item">
+                <h4>متطوع &mdash; الدعم التربوي بعد زلزال الحوز</h4>
+                <p>تقديم دعم تربوي لفائدة التلاميذ المتضررين &bull; تنظيم أنشطة تعليمية وترفيهية للتخفيف من الآثار النفسية</p>
+                <span class="badge badge-accent" style="margin-top:8px;">أكتوبر 2023 | جماعة ثلاث نيعقوب، الحوز</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- المهارات -->
+    <div class="card reveal" style="margin-top:1.5rem;">
+        <div class="card-title">المهارات والكفايات</div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+            <div>
+                <h4 style="margin-bottom:1rem; color:var(--primary);">المهارات التربوية</h4>
+                <div style="display:flex; flex-direction:column; gap:12px;">
+                    <div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:5px;">
+                            <span style="font-size:0.88rem;">التواصل الفعال</span>
+                            <span style="font-size:0.82rem; color:var(--primary);">90%</span>
+                        </div>
+                        <div class="progress-container" style="height:7px;">
+                            <div class="progress-bar" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:5px;">
+                            <span style="font-size:0.88rem;">التخطيط والإعداد</span>
+                            <span style="font-size:0.82rem; color:var(--primary);">85%</span>
+                        </div>
+                        <div class="progress-container" style="height:7px;">
+                            <div class="progress-bar" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display:flex; justify-content:space-between; margin-bottom:5px;">
+                            <span style="font-size:0.88rem;">التأقلم المهني</span>
+                            <span style="font-size:0.82rem; color:var(--primary);">92%</span>
+                        </div>
+                        <div class="progress-container" style="height:7px;">
+                            <div class="progress-bar" data-width="92%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4 style="margin-bottom:1rem; color:var(--primary);">مهارات أخرى</h4>
+                <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:0.5rem;">
+                    <span class="badge badge-primary">الرسم</span>
+                    <span class="badge badge-primary">التصميم</span>
+                    <span class="badge badge-primary">الإنتاج الموسيقي</span>
+                    <span class="badge badge-primary">الخط</span>
+                    <span class="badge badge-primary">Microsoft Office</span>
+                    <span class="badge badge-primary">PowerPoint التفاعلي</span>
+                    <span class="badge badge-primary">المنصات الرقمية</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- معرض المسار -->
+    <div class="card reveal">
+        <div class="card-title">محطات من المسار الأكاديمي والمهني</div>
+        <div class="gallery-grid stagger-children" style="margin-top:1rem;">
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F393;</div>
+                <div class="gallery-label">المسار الأكاديمي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F465;</div>
+                <div class="gallery-label">العمل الجماعي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F4DA;</div>
+                <div class="gallery-label">التعلم الذاتي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x2764;</div>
+                <div class="gallery-label">التطوع</div>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <footer class="footer">
+        <p>الملف التراكمي الرقمي | فوج 4 | 2025-2026</p>
+    </footer>
+    <button class="back-to-top" id="backToTop">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الرئيسية | الملف التراكمي الرقمي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800;900&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo-crmef.png" alt="CRMEF" class="navbar-logo-img">
+                <div>
+                    <span>ملفي التراكمي</span>
+                    <div class="navbar-sub">CRMEF Marrakech-Safi</div>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+                <span class="theme-icon-dark">&#9790;</span>
+                <span class="theme-icon-light">&#9728;</span>
+            </button>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="cv.html">السيرة الذاتية</a></li>
+                <li><a href="motivation.html">رسالة التحفيز</a></li>
+                <li><a href="modules.html">التحليل التركيبي</a></li>
+                <li><a href="practice.html">التداريب الميدانية</a></li>
+                <li><a href="creativity.html">التجارب والإبداعات</a></li>
+                <li><a href="project.html">المشروع الشخصي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<main class="main-content">
+    <!-- البروفايل -->
+    <div class="profile-hero reveal">
+        <div class="profile-avatar">
+            <div class="avatar-ring"></div>
+            <div class="avatar-ring"></div>
+            <div class="avatar-ring"></div>
+            <img src="profile-photo.jpg" alt="رضا أيت امغار" class="avatar-photo">
+        </div>
+        <div class="profile-info">
+            <h1 class="typing-text" data-text="رضا أيت امغار"></h1>
+            <p class="subtitle">مسلك تأهيل أطر هيئة التدريس &mdash; تخصص المزدوج</p>
+            <p style="color:var(--text-dim); margin-bottom:1.5rem; font-size:0.9rem;">
+                المركز الجهوي لمهن التربية والتكوين &mdash; مراكش آسفي | ملحقة المشور | الموسم 2025-2026
+            </p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:1.5rem; justify-content:center;">
+                <span class="badge badge-primary">فوج 4</span>
+                <span class="badge badge-accent">تأطير: أ. الحسن ادوعزيز</span>
+            </div>
+            <div class="institution-badge reveal">
+                <img src="logo-crmef.png" alt="شعار المركز الجهوي لمهن التربية والتكوين" class="institution-logo">
+                <div class="institution-text">
+                    <span class="institution-name">المركز الجهوي لمهن التربية والتكوين</span>
+                    <span class="institution-sub">جهة مراكش آسفي &mdash; ملحقة المشور</span>
+                </div>
+            </div>
+            <div class="stats-row stagger-children">
+                <div class="stat-box">
+                    <div class="stat-number counter" data-target="18">0</div>
+                    <div class="stat-label">مجزوءة التكوين الحضوري</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number counter" data-target="9">0</div>
+                    <div class="stat-label">محطات التدريب الميداني</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number counter" data-target="3">0</div>
+                    <div class="stat-label">مجالات كفايات</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number counter" data-target="1">0</div>
+                    <div class="stat-label">مشروع شخصي مؤطر</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clock & Calendar Widgets -->
+    <div class="widgets-grid">
+        <div class="widget-clock reveal">
+            <div class="analog-clock">
+                <div class="clock-markers" id="clockMarkers"></div>
+                <div class="clock-hand hand-hour" id="handHour"></div>
+                <div class="clock-hand hand-minute" id="handMinute"></div>
+                <div class="clock-hand hand-second" id="handSecond"></div>
+                <div class="clock-center"></div>
+            </div>
+            <div class="clock-time" id="clockTime">00:00</div>
+            <div class="clock-seconds" id="clockSeconds">:00</div>
+            <div class="clock-date" id="clockDate"></div>
+            <div class="clock-day" id="clockDay"></div>
+            <div class="clock-greeting" id="clockGreeting"></div>
+        </div>
+        <div class="widget-calendar reveal">
+            <div class="calendar-header">
+                <button class="calendar-nav" id="calPrev">&rarr;</button>
+                <div class="calendar-title" id="calTitle"></div>
+                <button class="calendar-nav" id="calNext">&larr;</button>
+            </div>
+            <div class="calendar-weekdays">
+                <div class="calendar-weekday">أحد</div>
+                <div class="calendar-weekday">إثن</div>
+                <div class="calendar-weekday">ثلا</div>
+                <div class="calendar-weekday">أرب</div>
+                <div class="calendar-weekday">خمي</div>
+                <div class="calendar-weekday">جمع</div>
+                <div class="calendar-weekday">سبت</div>
+            </div>
+            <div class="calendar-days" id="calDays"></div>
+        </div>
+    </div>
+
+    <!-- Quote Ticker -->
+    <div class="ticker-widget reveal">
+        <div class="ticker-label">اقتباس اليوم</div>
+        <div class="ticker-text" id="tickerText"></div>
+    </div>
+
+    <!-- تقديم عام -->
+    <div class="card reveal">
+        <div class="card-title">تقديم عام</div>
+        <div class="prose-block">
+            يأتي هذا الملف التراكمي في إطار البرنامج التكويني لسنة 2026، الذي يشرف على تنفيذه المركز الجهوي لمهن التربية والتكوين &mdash; جهة مراكش آسفي، ملحقة المشور، وذلك وفق رؤية تربوية متكاملة تروم تأهيل الطلبة المتدربين تأهيلا نظريا وعمليا، سواء داخل فضاءات التكوين بالمركز أو في مؤسسات التدريب الميداني التابعة للأكاديمية الجهوية للتربية والتكوين.
+        </div>
+        <div class="prose-block">
+            ويندرج هذا البرنامج ضمن مقاربة شمولية تستهدف تطوير الرصيد المعرفي والبيداغوجي للطالب المتدرب، إلى جانب تنمية كفاياته المهنية، بما يمكنه من ممارسة فعل التدريس بكفاءة وفعالية. كما يسعى إلى ترسيخ فهم عميق للأسس النظرية للتربية والتعليم، وتعزيز القدرة على تحليل الممارسات الصفية وتقويمها في أفق تحسينها وتطويرها بشكل مستمر.
+        </div>
+        <div class="prose-block">
+            وفي السياق ذاته، يولي التكوين أهمية خاصة للنمو المهني للطالب المتدرب، من خلال توفير بيئة تعليمية محفزة قائمة على التفاعل والتجريب، تتيح له فرصة توظيف المعارف والمهارات المكتسبة في وضعيات تعليمية حقيقية. كما يشجع هذا المسار التكويني على تبني التفكير النقدي والممارسة التأملية، بما يسهم في تطوير الأداء التربوي والارتقاء بجودته.
+        </div>
+    </div>
+
+    <!-- الفهرس -->
+    <div class="card reveal">
+        <div class="card-title">فهرس الملف التراكمي</div>
+        <ul class="toc-list" style="margin-top:1rem;">
+            <li><a href="cv.html">السيرة الذاتية</a></li>
+            <li><a href="motivation.html">رسالة التحفيز</a></li>
+            <li><a href="modules.html">التحليل التركيبي &mdash; المجال الأول: سياق ممارسة المهنة</a></li>
+            <li><a href="modules.html">التحليل التركيبي &mdash; المجال الثاني: مجال التخصص</a></li>
+            <li><a href="modules.html">التحليل التركيبي &mdash; المجال الثالث: الكفايات المهنية</a></li>
+            <li><a href="modules.html">التحليل التركيبي لأنشطة التكوين الذاتي</a></li>
+            <li><a href="practice.html">أنشطة التداريب الميدانية &mdash; المحطات التسع</a></li>
+            <li><a href="creativity.html">التجارب التكوينية في الأنشطة المندمجة</a></li>
+            <li><a href="creativity.html">الإبداعات</a></li>
+            <li><a href="project.html">المشروع الشخصي: منصة خطاط الصغار</a></li>
+        </ul>
+    </div>
+
+    <!-- خريطة الرحلة -->
+    <div class="card reveal">
+        <div class="card-title">خريطة التكوين &mdash; المجالات الثلاثة</div>
+        <div class="grid grid-3 stagger-children" style="margin-top:1rem;">
+            <div class="station completed">
+                <div class="station-number">1</div>
+                <h3 style="font-size:1rem; margin-bottom:8px;">سياق ممارسة المهنة</h3>
+                <p style="font-size:0.82rem; color:var(--text-muted);">أخلاقيات المهنة | التعلم الرقمي | منهجية البحث التدخلي | التداريب الميدانية</p>
+                <div style="margin-top:10px;">
+                    <span class="badge badge-success">مكتمل</span>
+                </div>
+            </div>
+            <div class="station completed">
+                <div class="station-number">2</div>
+                <h3 style="font-size:1rem; margin-bottom:8px;">مجال التخصص</h3>
+                <p style="font-size:0.82rem; color:var(--text-muted);">اللغة العربية | الفرنسية | الرياضيات | العلوم | الاجتماعيات | التربية الإسلامية</p>
+                <div style="margin-top:10px;">
+                    <span class="badge badge-success">مكتمل</span>
+                </div>
+            </div>
+            <div class="station completed">
+                <div class="station-number">3</div>
+                <h3 style="font-size:1rem; margin-bottom:8px;">الكفايات المهنية</h3>
+                <p style="font-size:0.82rem; color:var(--text-muted);">علوم التربية | الديداكتيك | التخطيط | التدبير | التقويم | تحليل الممارسة</p>
+                <div style="margin-top:10px;">
+                    <span class="badge badge-success">مكتمل</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- معرض المسار التكويني بدون صور -->
+    <div class="card reveal">
+        <div class="card-title">محطات من المسار التكويني</div>
+        <div class="gallery-grid stagger-children" style="margin-top:1rem;">
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3EB;</div>
+                <div class="gallery-label">التكوين بالمركز</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F4D6;</div>
+                <div class="gallery-label">التعلم النشط</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F393;</div>
+                <div class="gallery-label">القسم الدراسي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F4CB;</div>
+                <div class="gallery-label">الممارسة الصفية</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F465;</div>
+                <div class="gallery-label">العمل الجماعي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F50D;</div>
+                <div class="gallery-label">البحث والتعلم</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- شكر -->
+    <div class="card reveal">
+        <div class="card-title">شكر وامتنان</div>
+        <div class="quote-block">
+            يتقدم الطالب المتدرب رضا أيت امغار بخالص عبارات الشكر والتقدير إلى إدارة المركز الجهوي لمهن التربية والتكوين &mdash; ملحقة المشور، وإلى كافة الأطر التربوية والإدارية، اعترافا بما بذلوه من جهود قيمة في تأطيرنا وتوجيهنا خلال مسارنا التكويني.
+            <br><br>
+            شكر خاص للأستاذ الحسن ادوعزيز على التأطير والتوجيه.
+        </div>
+    </div>
+
+    <!-- مشاركة الملف -->
+    <div class="card reveal" style="text-align:center;">
+        <div class="card-title" style="justify-content:center;">مشاركة الملف</div>
+        <div class="qr-placeholder qr-real">
+            <img src="qr-code.jpeg" alt="QR Code - امسح لمشاركة الملف" class="qr-image">
+        </div>
+        <p style="color:var(--text-dim); font-size:0.85rem; margin-top:10px;">امسح الكود لمشاهدة الملف على هاتفك</p>
+        <button class="btn btn-primary copy-link" style="margin-top:1rem;">نسخ رابط الملف</button>
+    </div>
+</main>
+
+    <footer class="footer">
+        <p>الملف التراكمي الرقمي | فوج 4 | المركز الجهوي لمهن التربية والتكوين &mdash; مراكش آسفي | 2025-2026</p>
+    </footer>
+    <button class="back-to-top" id="backToTop">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+</html>

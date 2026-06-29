@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التجارب والإبداعات | الملف التراكمي الرقمي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800;900&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo-crmef.png" alt="CRMEF" class="navbar-logo-img">
+                <div>
+                    <span>ملفي التراكمي</span>
+                    <div class="navbar-sub">CRMEF Marrakech-Safi</div>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+                <span class="theme-icon-dark">&#9790;</span>
+                <span class="theme-icon-light">&#9728;</span>
+            </button>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="cv.html">السيرة الذاتية</a></li>
+                <li><a href="motivation.html">رسالة التحفيز</a></li>
+                <li><a href="modules.html">التحليل التركيبي</a></li>
+                <li><a href="practice.html">التداريب الميدانية</a></li>
+                <li><a href="creativity.html" class="active">التجارب والإبداعات</a></li>
+                <li><a href="project.html">المشروع الشخصي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<main class="main-content">
+    <div class="section-header">
+        <div class="section-icon">&#x1F4A1;</div>
+        <h2>التجارب والإبداعات</h2>
+    </div>
+
+    <!-- تبويبات -->
+    <div class="tabs">
+        <button class="tab-btn active" data-tab="workshops">الورشات التربوية</button>
+        <button class="tab-btn" data-tab="creativity">الإبداعات</button>
+    </div>
+
+    <!-- الورشات -->
+    <div id="workshops" class="tab-content active">
+        <div class="card reveal">
+            <div class="card-title">التجارب التكوينية في الأنشطة المندمجة</div>
+            <div class="prose-block">
+                لقد شكلت الورشات التربوية التي نظمها المركز الجهوي لمهن التربية والتكوين في إطار حصص الأنشطة المندمجة فضاء غنيا للتعلم والتجريب، حيث أتاح لي الانخراط فيها فرصة تطوير كفايات مهنية متعددة.
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:1rem; margin-top:1.5rem;">
+                <div class="module-item" style="border-color:var(--primary);">
+                    <h4>ورشة الملف التراكمي الرقمي &mdash; أ. خالد أزلماض</h4>
+                    <p>مثلت مدخلاً عمليا إلى التوثيق الرقمي، حيث تعلمت كيفية تنظيم المعطيات التكوينية بشكل منهجي واحترافي، مما يعزز القدرة على تتبع المسار المهني بدقة ويجعل من الملف التراكمي أداة للتأمل والتقويم الذاتي.</p>
+                </div>
+
+                <div class="module-item" style="border-color:var(--accent);">
+                    <h4>ورشة الإذاعة المدرسية &mdash; أ. محمد اسرا</h4>
+                    <p>ساعدتني على تنمية مهارات التواصل الشفهي والتخطيط الجماعي، واكتساب تقنيات الإلقاء وضبط الصوت، إلى جانب القدرة على إعداد برامج إذاعية مدرسية تساهم في تنشيط الحياة المدرسية.</p>
+                </div>
+
+                <div class="module-item" style="border-color:var(--success);">
+                    <h4>ورشة التنشيط التربوي &mdash; أ. فيصل كابول</h4>
+                    <p>أبرزت أهمية الأنشطة التفاعلية في تحفيز المتعلمين، حيث تعلمت كيفية تصميم وتنفيذ أنشطة تربوية مبتكرة تستجيب لحاجياتهم، وتكسر رتابة الدروس التقليدية، مما يعزز دافعية التعلم.</p>
+                </div>
+
+                <div class="module-item" style="border-color:var(--warning);">
+                    <h4>ورشة التشبيك الموضوعاتي &mdash; أ. مليكة بوطالب</h4>
+                    <p>كانت فرصة لاكتشاف كيفية بناء روابط بين المواد الدراسية المختلفة، وتوظيف المقاربة التشاركية في تقديم تعلم مندمج يربط بين المعرفة والواقع، وهو ما يعزز التفكير النقدي.</p>
+                </div>
+
+                <div class="module-item" style="border-color:var(--primary-light);">
+                    <h4>ورشة المهارات الحياتية &mdash; أ. سالمة الراجي</h4>
+                    <p>شكلت محطة نوعية، حيث تعلمت كيفية إدماج المهارات الحياتية في الممارسات الصفية، مثل مهارات التواصل، حل المشكلات، واتخاذ القرار، مما يعزز شخصية المتعلم ويؤهله للتفاعل الإيجابي مع محيطه.</p>
+                </div>
+
+                <div class="module-item">
+                    <h4>اللقاء مع أحد خريجي المركز</h4>
+                    <p>وفر لي منظوراً واقعياً حول تحديات المهنة وأساليب النجاح فيها، وشكل شهادة حية عززت لدي الوعي بمتطلبات الممارسة المهنية، وأثارت في نفسي الدافعية والطموح لمواصلة التكوين الذاتي.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- أنشطة إضافية -->
+        <div class="card reveal">
+            <div class="card-title">أنشطة تربوية إضافية</div>
+            <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+                <div class="module-item">
+                    <h4>الدوري الرياضي &mdash; 29 أبريل 2026</h4>
+                    <p>نهائي دوري كرة القدم المصغرة بين الفوج الثالث والفوج الأول شعبة اللغة الأمازيغية. أضفى طلبة الفوج الرابع طابعا احتفاليا بتقديم نشيد تربوي "فرس علي" قبيل انطلاق المباراة.</p>
+                </div>
+                <div class="module-item">
+                    <h4>ورشة الأنشودة التربوية &mdash; 13 مارس 2026</h4>
+                    <p>أطّرت أ. مليكة أبو طالب ورشة تطبيقية تناولت الأنشودة التربوية بوصفها أداة ديداكتيكية لا مجرد ترفيه، تؤدي وظائف نفسية ولغوية وحركية وتربوية.</p>
+                </div>
+                <div class="module-item" style="grid-column: 1 / -1;">
+                    <h4>ورشة الأنشودة والألعاب التربوية &mdash; 20 مارس 2026</h4>
+                    <p>قاد أ. فيصل كابول ورشة اشتغل فيها الطلبة في مجموعات على أناشيد بالعربية والفرنسية، مع محاكاة وضعيات صفية حقيقية. خصّص جزء من الورشة للألعاب التربوية التي تنمّي الانتباه والتركيز والرصيد اللغوي.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الإبداعات -->
+    <div id="creativity" class="tab-content">
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F5A5;</div>
+                <div class="gallery-label" style="font-weight:600;">تأطير حصة PowerPoint</div>
+                <div class="gallery-label">لفائدة طلبة الفوج 4</div>
+                <span class="badge badge-success" style="margin-top:8px;">مكتمل</span>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3A8;</div>
+                <div class="gallery-label" style="font-weight:600;">تزيين القاعة 4</div>
+                <div class="gallery-label">احتفاء بشهر رمضان</div>
+                <span class="badge badge-success" style="margin-top:8px;">مكتمل</span>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F469;</div>
+                <div class="gallery-label" style="font-weight:600;">اليوم العالمي للمرأة</div>
+                <div class="gallery-label">شهادات تقديرية وبطاقات تهنئة</div>
+                <span class="badge badge-success" style="margin-top:8px;">مكتمل</span>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3B5;</div>
+                <div class="gallery-label" style="font-weight:600;">التنشيط التربوي</div>
+                <div class="gallery-label">"من كوة لنا" و "هللي يا رياح"</div>
+                <span class="badge badge-success" style="margin-top:8px;">مكتمل</span>
+            </div>
+        </div>
+
+        <!-- وصف الإبداعات -->
+        <div class="card reveal" style="margin-top:2rem;">
+            <div class="card-title">وصف التجارب الإبداعية</div>
+            <div style="display:flex; flex-direction:column; gap:1rem; margin-top:1rem;">
+                <div class="prose-block">
+                    <h4>&#x1F5A5; تأطير حصة PowerPoint لفائدة طلبة الفوج 4</h4>
+                    <p>خلال إحدى حصص التكوين، وبسبب غياب الأستاذ المكون، توليت زمام المبادرة لتأطير زملائي الطلبة المتدربين في الفوج، حيث خصصت ساعة كاملة لتقاسم الأساسيات والخدع في برنامج PowerPoint. ركزت على خاصيتي Animation وTransition، ومبادئ التصميم البصري. وأشرت إلى مواقع مفيدة مثل Sketchfab للنماذج ثلاثية الأبعاد.</p>
+                </div>
+                <div class="prose-block">
+                    <h4>&#x1F3A8; المساهمة في تزيين القاعة 4</h4>
+                    <p>ساهمت في تزيين القسم احتفاء بشهر رمضان الكريم، حيث عملت على إدخال لمسات فنية وزخرفية أضفت جوا روحيا وجماليا. مكنتني هذه التجربة من تنمية الحس الفني والذوق الجمالي، وتعزيز روح العمل الجماعي.</p>
+                </div>
+                <div class="prose-block">
+                    <h4>&#x1F469; المساهمة في نشاط اليوم العالمي للمرأة</h4>
+                    <p>شاركت في الأنشطة بمناسبة اليوم العالمي للمرأة، حيث توليت تصميم شهادات تقديرية لفائدة الأستاذات المكونات، إضافة إلى إعداد بطاقات تهنئة لجميع الإناث في فوجنا. عززت لدي الحس الإبداعي والقدرة على توظيف أدوات التصميم في خدمة العمل التربوي.</p>
+                </div>
+                <div class="prose-block">
+                    <h4>&#x1F3B5; التنشيط التربوي بالأناشيد</h4>
+                    <p>توليت تأطير التنشيط التربوي داخل القسم من خلال تقديم أناشيد مثل "من كوة لنا" و "هللي يا رياح" في فترات متفرقة، مما ساهم في خلق جو من الانسجام والحيوية. كما قاسمت مع زملائي حزمة من الأناشيد الإضافية لتنويع وسائل التنشيط.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- إحصائيات -->
+        <div class="card reveal" style="margin-top:1.5rem;">
+            <div class="card-title">إحصائيات</div>
+            <div class="grid grid-4" style="margin-top:1rem;">
+                <div class="stat-box">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">ورشات تربوية</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">إبداعات</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">أنشطة رياضية وتربوية</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">نسبة المشاركة</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الأنشطة الإبداعية -->
+    <div class="card reveal">
+        <div class="card-title">فضاءات الإبداع</div>
+        <div class="gallery-grid stagger-children" style="margin-top:1rem;">
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3A8;</div>
+                <div class="gallery-label">التصميم الفني</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3EB;</div>
+                <div class="gallery-label">الورشات التربوية</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F91D;</div>
+                <div class="gallery-label">العمل الجماعي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3AF;</div>
+                <div class="gallery-label">التنشيط التربوي</div>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <footer class="footer">
+        <p>الملف التراكمي الرقمي | فوج 4 | 2025-2026</p>
+    </footer>
+    <button class="back-to-top" id="backToTop">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+</html>

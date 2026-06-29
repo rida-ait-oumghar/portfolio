@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رسالة التحفيز | الملف التراكمي الرقمي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800;900&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo-crmef.png" alt="CRMEF" class="navbar-logo-img">
+                <div>
+                    <span>ملفي التراكمي</span>
+                    <div class="navbar-sub">CRMEF Marrakech-Safi</div>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+                <span class="theme-icon-dark">&#9790;</span>
+                <span class="theme-icon-light">&#9728;</span>
+            </button>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="cv.html">السيرة الذاتية</a></li>
+                <li><a href="motivation.html" class="active">رسالة التحفيز</a></li>
+                <li><a href="modules.html">التحليل التركيبي</a></li>
+                <li><a href="practice.html">التداريب الميدانية</a></li>
+                <li><a href="creativity.html">التجارب والإبداعات</a></li>
+                <li><a href="project.html">المشروع الشخصي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<main class="main-content">
+    <div class="section-header">
+        <div class="section-icon">&#x1F4DD;</div>
+        <h2>رسالة التحفيز</h2>
+    </div>
+
+    <!-- شكر عام -->
+    <div class="card reveal">
+        <div class="card-title">شكر وامتنان</div>
+        <div style="text-align:center; margin-bottom:1.5rem; padding-bottom:1rem; border-bottom:1px solid var(--border-color);">
+            <div style="font-size:1.1rem; font-weight:700; color:var(--primary);">إلى إدارة ملحقة المشور وطاقم الأساتذة الكرام</div>
+        </div>
+        <div class="prose-block">
+            <p>يسعدني أن أتقدم بخالص عبارات الشكر والتقدير إلى إدارة المركز الجهوي لمهن التربية والتكوين &mdash; ملحقة المشور، وإلى كافة الأطر التربوية والإدارية، اعترافا بما بذلوه من جهود قيمة في تأطيرنا وتوجيهنا خلال مسارنا التكويني.</p>
+        </div>
+        <div class="prose-block">
+            <p>لقد كان لحرصكم المستمر على نقل المعارف والخبرات، واعتمادكم أساليب تربوية راقية قائمة على التوجيه والمواكبة، بالغ الأثر في تنمية كفاياتنا المهنية وتعزيز استعدادنا لممارسة مهنة التدريس بكفاءة واقتدار.</p>
+        </div>
+        <div class="prose-block">
+            <p>كما أن تفانيكم في العمل، وصبركم في الإرشاد، واهتمامكم بتطوير قدراتنا، شكل مصدر إلهام حقيقي لنا، وعكس حساً عالياً بالمسؤولية تجاه رسالة التربية والتكوين.</p>
+        </div>
+        <div class="quote-block" style="border-color:var(--accent);">
+            شكر خاص للأستاذ الحسن ادوعزيز على التأطير والتوجيه خلال مسارنا التكويني.
+        </div>
+    </div>
+
+    <!-- رسالة التحفيز -->
+    <div class="card reveal">
+        <div style="display:flex; align-items:center; gap:16px; margin-bottom:2rem; padding-bottom:1.5rem; border-bottom:1px solid var(--border-color);">
+            <div style="width:60px; height:60px; border-radius:50%; background:var(--gradient-main); display:flex; align-items:center; justify-content:center; font-size:1.5rem;">&#x1F468;</div>
+            <div>
+                <div style="font-size:1.1rem; font-weight:700;">إلى السيد مدير ملحقة المشور</div>
+                <div style="color:var(--text-muted); font-size:0.9rem; margin-top:4px;">التابعة للمركز الجهوي لمهن التربية والتكوين مراكش آسفي</div>
+                <div style="color:var(--text-dim); font-size:0.85rem; margin-top:2px;">في شخص السيد عبد الحفيظ ملوكي</div>
+            </div>
+        </div>
+
+        <div class="prose-block">
+            <p>السلام عليكم ورحمة الله تعالى وبركاته، وبعد،</p>
+            <br>
+            <p>يشرفني أن أتقدم إلى سيادتكم بهذه الرسالة، بصفتي طالبا متدربا بسلك تأهيل أطر هيئة التدريس &mdash; مسلك التعليم الابتدائي (تخصص مزدوج)، بالمركز الجهوي لمهن التربية والتكوين مراكش آسفي &mdash; ملحقة المشور.</p>
+        </div>
+
+        <div class="prose-block">
+            <p>وأود من خلالها أن أعبر عن مدى جديتي في التكوين، وحرصي المتواصل على الاستفادة من مختلف الحصص النظرية والتطبيقية، بما يسهم في تنمية كفاياتي التربوية والمهنية بشكل تدريجي ومتوازن.</p>
+        </div>
+
+        <div class="prose-block">
+            <p>ورغم أن خلفيتي الدراسية والمهنية تنتمي إلى المجال التقني، فإنني أعمل بكل اجتهاد على اكتساب الأسس والمهارات الضرورية لممارسة مهنة التدريس، لاسيما ما يرتبط منها بالتواصل الفعال مع المتعلمين، والتخطيط الجيد للتعلمات، والتدبير الناجع للوضعيات الصفية.</p>
+        </div>
+
+        <div class="prose-block">
+            <p>كما تجدر الإشارة إلى أن انخراطي السابق في بعض الأنشطة الجمعوية، ومشاركتي في مبادرات الدعم التربوي، قد أسهما بشكل كبير في تعزيز ميولي نحو مجال التعليم، ومكناني من استيعاب أهمية الدور التربوي الذي يضطلع به الأستاذ في تأطير المتعلمين ومواكبتهم.</p>
+        </div>
+
+        <div class="prose-block">
+            <p>وإذ أتابع مساري التكويني، فإنني أطمح إلى تطوير قدراتي بشكل مستمر، والاستعداد الجيد لتحمل مسؤولية التدريس مستقبلا بكل جدية والتزام، بما ينسجم مع انتظارات المنظومة التربوية ويساهم في الارتقاء بجودة التعلمات.</p>
+        </div>
+
+        <div class="prose-block">
+            <p>وفي الختام، تقبلوا، سيدي المدير، فائق عبارات التقدير والاحترام.</p>
+            <br>
+            <p>والسلام.</p>
+        </div>
+
+        <div style="text-align:left; margin-top:2rem; padding-top:1.5rem; border-top:1px solid var(--border-color);">
+            <p style="font-weight:700; color:var(--primary-light);">رضا أيت امغار</p>
+            <p style="color:var(--text-dim); font-size:0.85rem;">طالب متدرب &mdash; فوج 4 | مسلك التعليم الابتدائي (تخصص مزدوج)</p>
+        </div>
+    </div>
+</main>
+
+    <footer class="footer">
+        <p>الملف التراكمي الرقمي | فوج 4 | 2025-2026</p>
+    </footer>
+    <button class="back-to-top" id="backToTop">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+</html>

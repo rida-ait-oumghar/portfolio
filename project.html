@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المشروع الشخصي | الملف التراكمي الرقمي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800;900&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo-crmef.png" alt="CRMEF" class="navbar-logo-img">
+                <div>
+                    <span>ملفي التراكمي</span>
+                    <div class="navbar-sub">CRMEF Marrakech-Safi</div>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+                <span class="theme-icon-dark">&#9790;</span>
+                <span class="theme-icon-light">&#9728;</span>
+            </button>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="cv.html">السيرة الذاتية</a></li>
+                <li><a href="motivation.html">رسالة التحفيز</a></li>
+                <li><a href="modules.html">التحليل التركيبي</a></li>
+                <li><a href="practice.html">التداريب الميدانية</a></li>
+                <li><a href="creativity.html">التجارب والإبداعات</a></li>
+                <li><a href="project.html" class="active">المشروع الشخصي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<main class="main-content">
+    <div class="section-header">
+        <div class="section-icon">&#x1F4BB;</div>
+        <h2>المشروع الشخصي المؤطر</h2>
+    </div>
+
+    <!-- بطاقة تعريفية بالمشروع -->
+    <div class="card reveal">
+        <div style="display:flex; align-items:center; gap:16px; margin-bottom:1.5rem; padding-bottom:1.5rem; border-bottom:1px solid var(--border-color);">
+            <div style="width:70px; height:70px; border-radius:16px; background:var(--gradient-main); display:flex; align-items:center; justify-content:center; font-size:2rem; flex-shrink:0;">&#x270D;</div>
+            <div>
+                <div style="font-size:1.2rem; font-weight:700; color:var(--primary);">منصة خطاط الصغار</div>
+                <div style="color:var(--text-muted); font-size:0.9rem; margin-top:4px;">التنشيط الرقمي كرافعة لتطوير المهارات المنهجية والجمالية للخط في اللغة العربية</div>
+            </div>
+        </div>
+        <div class="grid grid-3 stagger-children" style="margin-top:1rem;">
+            <div style="text-align:center; padding:1.5rem; background:#f8fafc; border-radius:var(--radius); border:1px solid var(--border-color);">
+                <div style="font-size:2rem; margin-bottom:8px;">&#x1F3EB;</div>
+                <div style="font-weight:600;">الفئة المستهدفة</div>
+                <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">متعلمو المستويات الأولى من التعليم الابتدائي</div>
+            </div>
+            <div style="text-align:center; padding:1.5rem; background:#f8fafc; border-radius:var(--radius); border:1px solid var(--border-color);">
+                <div style="font-size:2rem; margin-bottom:8px;">&#x1F4F1;</div>
+                <div style="font-weight:600;">نوع المشروع</div>
+                <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">منصة رقمية تفاعلية لتعليم الخط العربي</div>
+            </div>
+            <div style="text-align:center; padding:1.5rem; background:#f8fafc; border-radius:var(--radius); border:1px solid var(--border-color);">
+                <div style="font-size:2rem; margin-bottom:8px;">&#x1F4A1;</div>
+                <div style="font-weight:600;">المقاربة</div>
+                <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">بيداغوجيا اللعب + التعلم التفاعلي + التغذية الراجعة الفورية</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الإهداء -->
+    <div class="card reveal">
+        <div class="quote-block" style="border-color:var(--accent); background:rgba(212,132,90,0.04);">
+            <p style="font-size:1.1rem; font-weight:600; color:var(--accent); margin-bottom:1rem;">إهداء</p>
+            <p>﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ * خَلَقَ الْإِنْسَانَ مِنْ عَلَقٍ * اقْرَأْ وَرَبُّكَ الْأَكْرَمُ * الَّذِي عَلَّمَ بِالْقَلَمِ * عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ﴾</p>
+            <br>
+            <p>إلى روّاد التربية الذين يزرعون في ظلمة الجهل بذور النور، وإلى كلّ مؤطر يُضيء للمتدرب درب البحث والتجريب، فيؤمن بأنّ التجديد ليس خروجاً عن الأصالة، بل إحياءً لها.</p>
+            <br>
+            <p>وإلى كلّ من يؤمن بأنّ التراث الحي لا يُحفظ في المتاحف، بل يتنفّس في تطبيقات العصر، ويُشرق من جديد في واجهات رقمية تُحافظ على روحه.</p>
+        </div>
+    </div>
+
+    <!-- السياق العام -->
+    <div class="card reveal">
+        <div class="card-title">السياق العام للمشروع</div>
+        <div class="prose-block">
+            الخط العربي فن عريق يجمع بين الجمال والتعبير الروحي. ويوليه المنهاج اهتماماً بالغاً، لأنه يساعد المتعلم على تطوير دقة حركته وتنمية تركيزه وحسه الجماعي. غير أن الواقع الميداني يكشف عن جملة من الإشكاليات المتعلقة بتعليم الخط في الصفوف الأولى من التعليم الابتدائي؛ إذ تفتقر أغلب المؤسسات التعليمية إلى وسائل بيداغوجية تفاعلية وعصرية تستجيب لتطلعات المتعلمين في ظل ثورة التكنولوجيا الرقمية.
+        </div>
+        <div class="prose-block">
+            كما أن الأساليب التقليدية في تدريس الخط - التي تعتمد على التلقين والتكرار الآلي - باتت عاجزة عن إثارة دافعية المتعلمين وإشعال فضولهم المعرفي. ويُضاف إلى ذلك أن المتعلمين اليوم يعيشون في بيئة رقمية غنية تحيط بهم منذ الصغر، مما يولد لديهم توقعات تعلمية مختلفة.
+        </div>
+        <div class="prose-block">
+            انطلاقاً من هذه المعطيات، وفي إطار مساعي التجديد البيداغوجي، جاءت فكرة مشروع "خطاط الصغار" استجابة لهذه الحاجة؛ فهو منصة رقمية تفاعلية توظف تقنيات الويب لجعل تعلم الخط العربي تجربة ممتعة وهادفة، تجمع بين التعلم والجمال الفني والاستمتاع.
+        </div>
+    </div>
+
+    <!-- دوافع الاختيار -->
+    <div class="card reveal">
+        <div class="card-title">دوافع اختيار الموضوع</div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+            <div>
+                <h4 style="color:var(--primary); margin-bottom:1rem;">الدوافع الموضوعية</h4>
+                <div style="display:flex; flex-direction:column; gap:10px;">
+                    <div class="module-item" style="padding:1rem;">
+                        <p style="font-size:0.85rem;">ضعف الإقبال على تعلم الخط العربي في المستويات الأولى بسبب غياب وسائل تعليمية تفاعلية شيقة</p>
+                    </div>
+                    <div class="module-item" style="padding:1rem;">
+                        <p style="font-size:0.85rem;">محدودية الموارد الرقمية المتاحة المخصصة لتعليم الخط للمتعلمين الصغار باللغة العربية</p>
+                    </div>
+                    <div class="module-item" style="padding:1rem;">
+                        <p style="font-size:0.85rem;">وجود فجوة بين المناهج التقليدية لتدريس الخط والتطور التكنولوجي المتسارع</p>
+                    </div>
+                    <div class="module-item" style="padding:1rem;">
+                        <p style="font-size:0.85rem;">الحاجة الملحة إلى تنويع أساليب التدريس وتوظيف التكنولوجيا في خدمة التعلمات</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4 style="color:var(--accent); margin-bottom:1rem;">الدوافع الذاتية</h4>
+                <div style="display:flex; flex-direction:column; gap:10px;">
+                    <div class="module-item" style="padding:1rem; border-color:var(--accent);">
+                        <p style="font-size:0.85rem;">الاهتمام الشخصي بفن الخط العربي وبتوظيف التكنولوجيا الرقمية في خدمة الأهداف التربوية</p>
+                    </div>
+                    <div class="module-item" style="padding:1rem; border-color:var(--accent);">
+                        <p style="font-size:0.85rem;">الرغبة في تقديم إضافة نوعية تسهم في تطوير تدريس الخط وجعله فنا محبوبا لدى المتعلمين</p>
+                    </div>
+                    <div class="module-item" style="padding:1rem; border-color:var(--accent);">
+                        <p style="font-size:0.85rem;">الاقتناع بأهمية المزج الخلاق بين التراث الثقافي العربي والتقنيات الرقمية الحديثة</p>
+                    </div>
+                    <div class="module-item" style="padding:1rem; border-color:var(--accent);">
+                        <p style="font-size:0.85rem;">استثمار الكفايات التقنية المكتسبة في تصميم التطبيقات الرقمية التعليمية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الإطار النظري -->
+    <div class="card reveal">
+        <div class="card-title">الإطار النظري</div>
+        <div class="prose-block">
+            <h4>الخط العربي: تعريف ومكانة تربوية</h4>
+            <p>يُعرَّف الخط العربي بأنه فن تصوير الكلمات العربية المكتوبة بصورة جمالية متناسقة، تجمع بين الدقة التقنية في تشكيل الحروف والأناقة البصرية في ترتيبها. وقد أولى المنهاج الدراسي المغربي اهتماماً بالغاً بتنمية مهارات الخط، باعتباره مكوناً أساسياً في مادة اللغة العربية.</p>
+        </div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+            <div class="module-item">
+                <h4>أسس تربوية معتمدة</h4>
+                <p>النظرية البنائية: بناء المتعلم لمعرفته عبر التجربة والممارسة المباشرة على اللوحة الرقمية</p>
+                <p style="margin-top:6px;">بيداغوجيا اللعب: توظيف عناصر تحفيزية كالنجوم والمكافآت</p>
+                <p style="margin-top:6px;">النمذجة: مشاهدة رسم الحرف خطوة بخطوة لمحاكاة الأسلوب الصحيح</p>
+            </div>
+            <div class="module-item" style="border-color:var(--accent);">
+                <h4>مساهمات الخط في تنمية المتعلم</h4>
+                <p>تطوير المهارات الحركية الدقيقة</p>
+                <p style="margin-top:6px;">تعزيز القدرة على التركيز والانتباه</p>
+                <p style="margin-top:6px;">تنمية الحس الجمالي والذوق الفني</p>
+                <p style="margin-top:6px;">ترسيخ الهوية الثقافية والانتماء الحضاري</p>
+                <p style="margin-top:6px;">تحسين وضوح الكتابة اليدوية وسلامة الرسم الإملائي</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- الأهداف -->
+    <div class="card reveal">
+        <div class="card-title">أهداف المشروع</div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+            <div>
+                <h4 style="color:var(--primary); margin-bottom:1rem;">على مستوى المتعلم</h4>
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--primary);">
+                        <p style="font-size:0.85rem;">التمكن من رسم الحروف العربية بأشكالها الأربعة بشكل سليم ومتناسق</p>
+                    </div>
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--primary);">
+                        <p style="font-size:0.85rem;">اكتساب مهارة وضع الحروف بشكل صحيح بالنسبة للسطر المرجعي</p>
+                    </div>
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--primary);">
+                        <p style="font-size:0.85rem;">تنمية الدقة الحركية والتحكم في مسار القلم</p>
+                    </div>
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--primary);">
+                        <p style="font-size:0.85rem;">بناء قاعدة جماليةتمكن المتعلم من تقييم جودة خطه</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h4 style="color:var(--accent); margin-bottom:1rem;">على مستوى الأستاذ</h4>
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--accent);">
+                        <p style="font-size:0.85rem;">امتلاك أداة بيداغوجية رقمية مرنة وسهلة التوظيف</p>
+                    </div>
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--accent);">
+                        <p style="font-size:0.85rem;">التمكن من برمجة أنشطة خطية مخصصة وفق حاجيات المتعلمين</p>
+                    </div>
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--accent);">
+                        <p style="font-size:0.85rem;">توظيف وضع الأستاذ لإنشاء أوراق تدريب مخصصة</p>
+                    </div>
+                    <div style="padding:10px 14px; background:#f8fafc; border-radius:10px; border-right:3px solid var(--accent);">
+                        <p style="font-size:0.85rem;">متابعة تقدم المتعلمين عبر آليات التقييم الذاتي المدمجة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- تنفيذ المشروع -->
+    <div class="card reveal">
+        <div class="card-title">تنفيذ المشروع</div>
+
+        <!-- رموز المشروع -->
+        <div class="gallery-grid stagger-children" style="margin-bottom:1.5rem;">
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x270D;</div>
+                <div class="gallery-label">الخط العربي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F4BB;</div>
+                <div class="gallery-label">التعليم الرقمي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3AE;</div>
+                <div class="gallery-label">التعلم التفاعلي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F50D;</div>
+                <div class="gallery-label">البحث والتعلم</div>
+            </div>
+        </div>
+
+        <!-- النشاط الأول -->
+        <div class="module-item" style="margin-top:1rem;">
+            <h4>النشاط الأول: تصميم وبرمجة منصة "خطاط الصغار"</h4>
+            <p>شكّلت هذه المرحلة المحور الأكثر كثافة في المشروع. أُعيدت فيها ترجمة المعطيات البيداغوجية إلى منصة رقمية تفاعلية متكاملة باستخدام تقنيات HTML5 وCSS3 وJavaScript.</p>
+        </div>
+
+        <div class="card-title" style="font-size:1rem; margin-top:1.5rem; color:var(--primary);">البنية التقنية للمنصة</div>
+        <div class="grid grid-4 stagger-children" style="margin-top:0.5rem;">
+            <div class="stat-box">
+                <div style="font-size:1.5rem; margin-bottom:6px;">&#x1F3A8;</div>
+                <div style="font-weight:600; font-size:0.85rem;">طبقة الخلفية</div>
+                <div style="font-size:0.78rem; color:var(--text-muted);">السطور المرجعية (العربية، المنقطة، المسطرة، الفارغة)</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size:1.5rem; margin-bottom:6px;">&#x1F441;</div>
+                <div style="font-weight:600; font-size:0.85rem;">طبقة التتبع</div>
+                <div style="font-size:0.78rem; color:var(--text-muted);">صورة شفافة للحرف بأشكاله الأربعة</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size:1.5rem; margin-bottom:6px;">&#x2712;</div>
+                <div style="font-weight:600; font-size:0.85rem;">طبقة تأثيرات الحبر</div>
+                <div style="font-size:0.78rem; color:var(--text-muted);">تأثيرات بصرية تحاكي الحبر الحقيقي</div>
+            </div>
+            <div class="stat-box">
+                <div style="font-size:1.5rem; margin-bottom:6px;">&#x270D;</div>
+                <div style="font-weight:600; font-size:0.85rem;">طبقة الرسم الرئيسية</div>
+                <div style="font-size:0.78rem; color:var(--text-muted);">تستقبل خطوط المتعلم</div>
+            </div>
+        </div>
+
+        <div class="card-title" style="font-size:1rem; margin-top:1.5rem; color:var(--primary);">الميزات البيداغوجية المبرمجة</div>
+        <div class="grid grid-3 stagger-children" style="margin-top:0.5rem;">
+            <div class="module-item">
+                <h4>أنواع الأقلام</h4>
+                <p>قلم عادي، رصاص، ريشة خطاطة (تأثير كاليغرافي)</p>
+            </div>
+            <div class="module-item">
+                <h4>السطور العربية التقليدية</h4>
+                <p>أربعة خطوط في كل صف، السطر الأحمر هو المرجع الأساسي</p>
+            </div>
+            <div class="module-item">
+                <h4>وضع التتبع</h4>
+                <p>صورة شفافة للحرف بأشكاله الأربعة لتتبعها بالقلم</p>
+            </div>
+            <div class="module-item">
+                <h4>وضع التعلم</h4>
+                <p>شرح مراحل كتابة الحرف خطوة بخطوة</p>
+            </div>
+            <div class="module-item">
+                <h4>نظام النجوم</h4>
+                <p>منح نجمة بعد كل رسمة ناجحة مع تحفيز بصري وصوتي</p>
+            </div>
+            <div class="module-item">
+                <h4>وضع الأستاذ</h4>
+                <p>إنشاء ورقة تدريب مخصصة على أي كلمة مقررة</p>
+            </div>
+            <div class="module-item">
+                <h4>التقييم الذاتي</h4>
+                <p>تقييم الرسمة من 1 إلى 5 نجوم</p>
+            </div>
+            <div class="module-item">
+                <h4>وضع الأعسر</h4>
+                <p>قلب واجهة الأدوات لخدمة المتعلمين الأعاسر</p>
+            </div>
+            <div class="module-item">
+                <h4>الثيمات البصرية</h4>
+                <p>ثلاثة ثيمات: أبيض، سبورة، فضاء</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- النشاط 2 و 3 -->
+    <div class="grid grid-2">
+        <div class="card reveal">
+            <div class="card-title">النشاط الثاني: دليل الاستعمال</div>
+            <div class="prose-block" style="padding:1rem; font-size:0.88rem;">
+                تم إعداد دليل استعمال رقمي شامل يغطي:
+            </div>
+            <div style="display:flex; flex-direction:column; gap:8px; margin-top:0.5rem;">
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; display:flex; align-items:center; gap:8px;">
+                    <span>&#x2705;</span> شرح كيفية بدء استخدام المنصة (11 خطوة)
+                </div>
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; display:flex; align-items:center; gap:8px;">
+                    <span>&#x2705;</span> جدول اختصارات لوحة المفاتيح (6 اختصارات)
+                </div>
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; display:flex; align-items:center; gap:8px;">
+                    <span>&#x2705;</span> قاموس الحروف الكامل (28 حرفاً مع التصنيف)
+                </div>
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; display:flex; align-items:center; gap:8px;">
+                    <span>&#x2705;</span> شرح مفصل لكل وضع بيداغوجي
+                </div>
+            </div>
+        </div>
+
+        <div class="card reveal">
+            <div class="card-title">النشاط الثالث: تكوين المتدربين</div>
+            <div class="prose-block" style="padding:1rem; font-size:0.88rem;">
+                أُقيمت جلسة تكوينية لمتدربي الفوج الرابع بالمركز الجهوي للتعريف بالمنصة وكيفية توظيفها في تدريس الخط.
+            </div>
+            <div style="display:flex; flex-direction:column; gap:8px; margin-top:0.5rem;">
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem;">
+                    عرض تقديمي لمكونات المنصة البيداغوجية
+                </div>
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem;">
+                    شرح أنواع الأقلام والسطور ووضع التتبع
+                </div>
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem;">
+                    توزيع دليل الاستعمال على جميع المتدربين
+                </div>
+                <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem;">
+                    تدريب عملي على توظيف المنصة بشكل مستقل
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- التوظيف الميداني -->
+    <div class="card reveal">
+        <div class="card-title">التوظيف الميداني</div>
+        <div class="prose-block">
+            خلال الأسابيع المخصصة للتداريب الميدانية، جرى توظيف منصة "خطاط الصغار" في ثلاث حصص صفية (5 دقائق) بقسم المستوى الثالث ابتدائي بمؤسسة ابن زيدون 2.
+        </div>
+        <div class="grid grid-3 stagger-children" style="margin-top:1rem;">
+            <div class="station completed">
+                <div class="station-number">1</div>
+                <h4 style="font-size:0.95rem; margin-bottom:8px;">الحصة الأولى: الاكتشاف</h4>
+                <p style="font-size:0.82rem; color:var(--text-muted);">تعرف المتعلمون على واجهة المنصة وأقسامها، وجربوا الرسم الحر على اللوحة.</p>
+            </div>
+            <div class="station completed">
+                <div class="station-number">2</div>
+                <h4 style="font-size:0.95rem; margin-bottom:8px;">الحصة الثانية: التعلم الموجه</h4>
+                <p style="font-size:0.82rem; color:var(--text-muted);">اختار الأستاذ حرف الباء وفعّل وضع التتبع، حيث تتبّع المتعلمون الحرف بأشكاله الأربعة.</p>
+            </div>
+            <div class="station completed">
+                <div class="station-number">3</div>
+                <h4 style="font-size:0.95rem; margin-bottom:8px;">الحصة الثالثة: التوظيف والتقييم</h4>
+                <p style="font-size:0.82rem; color:var(--text-muted);">استخدام وضع الأستاذ لإنشاء ورقة تدريب على كلمة "قلم". ختمت الحصة بالتقييم الذاتي.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- النتائج -->
+    <div class="card reveal">
+        <div class="card-title">النتائج المحققة</div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+            <div class="module-item" style="border-color:var(--success);">
+                <h4 style="color:var(--success);">على مستوى دافعية المتعلمين</h4>
+                <p>رُصد ارتفاع محسوس في دافعية المتعلمين نحو الخط، إذ بات ينظر إليه كثير منهم باعتباره نشاطاً إبداعياً ممتعاً لا مجرد تمرين آلي مكرر.</p>
+            </div>
+            <div class="module-item" style="border-color:var(--success);">
+                <h4 style="color:var(--success);">على مستوى الممارسة المهنية</h4>
+                <p>وفّرت المنصة للأستاذ المتدرب أداةً بيداغوجية مرنة ومتعددة الاستخدامات؛ تُتيح إعداد أنشطة فردية وجماعية بمستويات متباينة من التوجيه.</p>
+            </div>
+        </div>
+        <div class="grid grid-4 stagger-children" style="margin-top:1.5rem;">
+            <div class="stat-box">
+                <div class="stat-number">28</div>
+                <div class="stat-label">حرفاً مُصنَّفاً</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">4</div>
+                <div class="stat-label">أشكال لكل حرف</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">3</div>
+                <div class="stat-label">أنواع أقلام</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">3</div>
+                <div class="stat-label">حصص ميدانية</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الخلاصات والتوصيات -->
+    <div class="card reveal">
+        <div class="card-title">الخلاصات والتوصيات</div>
+        <div class="prose-block">
+            تبين من خلال هذا المشروع أن إنشاء منصة رقمية تفاعلية لتعليم الخط العربي يشكل تجربة بيداغوجية واعدة تجمع بين البعد التكنولوجي والبعد التربوي. فقد أبان المشروع عن إمكانية توظيف الوسائط الرقمية كأداة داعمة للتعلمات، وكمحفز على تنمية شغف الخط لدى المتعلمين.
+        </div>
+        <div class="quote-block">
+            رغم محدودية الوقت المخصص للتوظيف وغياب بعض المعدات (السبورة التفاعلية، الألواح الرقمية)، إلا أن الاستثمار في المنصات الرقمية داخل المؤسسات التعليمية قد يفتح آفاقاً واعدة لتطوير الممارسات الصفية، وجعل العملية التعليمية أكثر جاذبية وملاءمة لمتطلبات العصر.
+        </div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1.5rem;">
+            <div>
+                <h4 style="color:var(--primary); margin-bottom:1rem;">توصيات للأساتذة</h4>
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; border-right:3px solid var(--primary);">توظيف المنصة بشكل منتظم مع اعتماد التدرج في التوجيه</div>
+                    <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; border-right:3px solid var(--primary);">الاستفادة من وضع الأستاذ لربط الأنشطة بالكلمات المقررة</div>
+                    <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; border-right:3px solid var(--primary);">توظيف لقطات الشاشة كأداة للتقييم التكويني</div>
+                </div>
+            </div>
+            <div>
+                <h4 style="color:var(--accent); margin-bottom:1rem;">توصيات للمسؤولين</h4>
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; border-right:3px solid var(--accent);">دمج توظيف المنصة ضمن وحدات تكوين تدريس الخط</div>
+                    <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; border-right:3px solid var(--accent);">تعزيز البنية التحتية الرقمية بالمؤسسات التعليمية</div>
+                    <div style="padding:8px 12px; background:#f8fafc; border-radius:8px; font-size:0.85rem; border-right:3px solid var(--accent);">تكوين الأساتذة في الاستعمال البيداغوجي للتكنولوجيا</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- المراجع -->
+    <div class="card reveal">
+        <div class="card-title">المراجع والمصادر</div>
+        <div class="grid grid-2 stagger-children" style="margin-top:1rem;">
+            <div>
+                <h4 style="color:var(--primary); margin-bottom:1rem; font-size:0.95rem;">المراجع البيداغوجية</h4>
+                <div style="display:flex; flex-direction:column; gap:8px; font-size:0.85rem; color:var(--text-muted);">
+                    <p>وزارة التربية الوطنية. (2021). المنهاج الدراسي للتعليم الابتدائي.</p>
+                    <p>بن عجمية، أحمد. (2014). تعليمية الخط العربي في المرحلة الابتدائية.</p>
+                    <p>البغدادي، هاشم محمد. (2015). قواعد الخط العربي. بيروت: دار الكتب العلمية.</p>
+                </div>
+            </div>
+            <div>
+                <h4 style="color:var(--accent); margin-bottom:1rem; font-size:0.95rem;">المراجع الرقمية والتقنية</h4>
+                <div style="display:flex; flex-direction:column; gap:8px; font-size:0.85rem; color:var(--text-muted);">
+                    <p>Canvas API Documentation — MDN Web Docs</p>
+                    <p>Progressive Web Apps Guide — Google Developers</p>
+                    <p>Google Fonts Arabic Collection</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <footer class="footer">
+        <p>الملف التراكمي الرقمي | فوج 4 | المركز الجهوي لمهن التربية والتكوين &mdash; مراكش آسفي | 2025-2026</p>
+    </footer>
+    <button class="back-to-top" id="backToTop">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+</html>

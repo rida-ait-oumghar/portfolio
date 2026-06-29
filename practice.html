@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التداريب الميدانية | الملف التراكمي الرقمي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800;900&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="floating-shapes">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo-crmef.png" alt="CRMEF" class="navbar-logo-img">
+                <div>
+                    <span>ملفي التراكمي</span>
+                    <div class="navbar-sub">CRMEF Marrakech-Safi</div>
+                </div>
+            </div>
+            <button class="theme-toggle" id="themeToggle" title="تبديل الوضع">
+                <span class="theme-icon-dark">&#9790;</span>
+                <span class="theme-icon-light">&#9728;</span>
+            </button>
+            <button class="menu-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="cv.html">السيرة الذاتية</a></li>
+                <li><a href="motivation.html">رسالة التحفيز</a></li>
+                <li><a href="modules.html">التحليل التركيبي</a></li>
+                <li><a href="practice.html" class="active">التداريب الميدانية</a></li>
+                <li><a href="creativity.html">التجارب والإبداعات</a></li>
+                <li><a href="project.html">المشروع الشخصي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+<main class="main-content">
+    <div class="section-header">
+        <div class="section-icon">&#x1F5FA;</div>
+        <h2>أنشطة التداريب الميدانية</h2>
+    </div>
+
+    <!-- ملخص -->
+    <div class="card reveal">
+        <div class="card-title">تحليل أنشطة التدريب</div>
+        <div class="prose-block">
+            شكّلت محطات التداريب الميدانية التي أجريتها بمؤسسة ابن زيدون 2 الابتدائية، رفقة الزميلتين فاطمة بوغروض وعبير العمراني، الفضاء الذي اختبرت فيه مباشرة الكفايات المرتبطة بسياق ممارسة المهنة، عبر تسع محطات متدرجة.
+        </div>
+        <div class="grid grid-4 stagger-children" style="margin-top:1.5rem;">
+            <div class="stat-box">
+                <div class="stat-number">9</div>
+                <div class="stat-label">محطات</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">54</div>
+                <div class="stat-label">ساعة (6 ساعات لكل محطة)</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">3</div>
+                <div class="stat-label">الفريق (رضا، فاطمة، عبير)</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">نسبة الإنجاز</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- معلومات المؤسسة -->
+    <div class="card reveal">
+        <div class="card-title">معلومات المؤسسة المستضيفة</div>
+        <div class="grid grid-3 stagger-children" style="margin-top:1rem;">
+            <div style="text-align:center; padding:1.5rem; background:rgba(255,255,255,0.02); border-radius:var(--radius);">
+                <div style="font-size:2rem; margin-bottom:8px;">&#x1F3EB;</div>
+                <div style="font-weight:600;">الاسم</div>
+                <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">مدرسة ابن زيدون 2 الابتدائية</div>
+            </div>
+            <div style="text-align:center; padding:1.5rem; background:rgba(255,255,255,0.02); border-radius:var(--radius);">
+                <div style="font-size:2rem; margin-bottom:8px;">&#x23F0;</div>
+                <div style="font-weight:600;">الغلاف الزمني</div>
+                <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">6 ساعات لكل محطة</div>
+            </div>
+            <div style="text-align:center; padding:1.5rem; background:rgba(255,255,255,0.02); border-radius:var(--radius);">
+                <div style="font-size:2rem; margin-bottom:8px;">&#x1F465;</div>
+                <div style="font-weight:600;">الفريق</div>
+                <div style="font-size:0.88rem; color:var(--text-muted); margin-top:4px;">أيت امغار رضا، بوغروض فاطمة، عمراني عبير</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- المحطات التسع -->
+    <div class="grid grid-2" style="margin-top:1.5rem;">
+        <!-- محطة 1 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">1</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">الاكتشاف والاستئناس</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">06 فبراير 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                استأنست بالوسط السوسيومهني للمؤسسة، وتعرفت على فضاءاتها ومكوناتها البشرية والتنظيمية. كُلّفت بصورة فجائية بتأطير حصة دعم في الهمزة المتوسطة بالمستوى الخامس لتعويض غياب الأستاذة. أدركت من خلال هذه التجربة أهمية الجاهزية المهنية والقدرة على التكيف مع الوضعيات الطارئة.
+            </div>
+        </div>
+
+        <!-- محطة 2 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">2</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">ملاحظة الفصل</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">13 فبراير 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                لاحظت حصة في اللغة الفرنسية بقسم مشترك بين المستويين الخامس والسادس. رصدت تحديات الانسجام اللغوي ومراعاة الفروق الفردية بين مستويين دراسيين. لاحظت اعتماد الاستاذة على تبسيط الشرح وتوظيف اللغة العربية في بعض اللحظات لتيسير الفهم.
+            </div>
+        </div>
+
+        <!-- محطة 3 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">3</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">تنويع التجربة &mdash; المستوى الثالث</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">20 فبراير 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                قررنا جماعيا تغيير المستوى لتنويع التجربة. لاحظت حصة في اللغة العربية بالمستوى الثالث مع الأستاذ نوردين الناني، وشاركت في تصحيح كراسات المتعلمين وتشخيص أنماط أخطائهم. هذه التجربة عززت قدرتنا على تحليل الممارسات الصفية بشكل جماعي.
+            </div>
+        </div>
+
+        <!-- محطة 4 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">4</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">تقديم درس &mdash; المستوى الثالث</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">27 فبراير 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                قدّمت حصة أنشطة مندمجة بالمستوى الثالث تضمنت تحدي السرد، والقراءة بتوظيف "كان وأخواتها"، والإنتاج الكتابي. واجهت تحديات في تدبير الزمن والحفاظ على استعمال اللغة العربية الفصحى وفق مبدأ الانغماس اللغوي.
+            </div>
+        </div>
+
+        <!-- محطة 5 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">5</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">التقويم والدعم والمعالجة</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">06 مارس 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                دبّرت فرض المراقبة المستمرة رقم 3 في مادة التربية الإسلامية، وانتقلت منه مباشرة إلى أنشطة دعم ومعالجة في القراءة والإنتاج الكتابي. أبرزت هذه التجربة أهمية التمفصل بين التقويم والدعم، حيث لم يكن التقويم هدفا في حد ذاته، بل مدخلاً لتشخيص التعثرات.
+            </div>
+        </div>
+
+        <!-- محطة 6 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">6</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">التقويم &mdash; إعادة الاختبار</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">13 مارس 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                حضرنا حصة إعادة اختبار في اللغة العربية للمستوى الثالث. تكلفت بمهام الملاحظة والحراسة. تم توظيف وسائل رقمية (المسلاط الضوئي) واعتماد تمرين في الفهم السمعي حيث قرأت نصا على المتعلمين مرتين. أدركت أهمية تنويع صيغ التقويم لتشمل مهارات متعددة.
+            </div>
+        </div>
+
+        <!-- محطة 7 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">7</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">تدبير حصة &mdash; الإنتاج الكتابي والتواصل</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">24 أبريل 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                توليت تدبير جزء مهم من الحصة التعليمية، حيث استهللت بكتابة فقرة بدفتر القسم حول أهمية التواصل، بالتزامن مع تمرير الأستاذ المستقبل لرائز التحدث والطلاقة. ثم ساءلت المتعلمين حول مفهوم التواصل وأهميته، وانتقلنا إلى استثمار النص القرائي ومناقشة تطور وسائل التواصل بين الماضي والحاضر. وشملت الحصة تصحيح الوضعية التدريسية الموازية وبعض التمارين السابقة، مما أتاح الوقوف على تعثرات المتعلمين وتصويبها فوريا عبر التقويم التكويني.
+            </div>
+        </div>
+
+        <!-- محطة 8 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">8</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">تدبير حصص &mdash; الدعم التربوي والقراءة</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">15 ماي 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                استهلت الحصة الصباحية بنشاط "اسمع ونفذ" لتهيئة المتعلمين للدخول في جو التعلم، ثم نشاط الطلاقة القرائية لتنمية مهارات القراءة السليمة. وفي مكون الظواهر اللغوية، اشتغلنا على تحويل الأفعال مع الضمائر في الماضي والمضارع والأمر. وفي الإنتاج الكتابي، أنجز المتعلمون نشاط "ترتيب القصة" عبر إعادة تنظيم مقاطعها سرديا. وفي التربية الإسلامية، تم تقديم درس "الله يرحمني ويعفو عني" ضمن مدخل الاقتداء، حيث تعرف المتعلمون على اسمي العفو والرحيم واستثمرنا أمثلة من واقعهم اليومي.
+            </div>
+        </div>
+
+        <!-- محطة 9 -->
+        <div class="station completed">
+            <div style="display:flex; justify-content:space-between; align-items:start;">
+                <div class="station-number">9</div>
+                <span class="badge badge-success">مكتمل</span>
+            </div>
+            <h3 style="margin:10px 0;">آخر محطة &mdash; منصة خطاط الصغال وتجربة ميدانية</h3>
+            <p style="color:var(--text-muted); font-size:0.85rem;">12 يونيو 2026</p>
+            <div class="prose-block" style="margin-top:1rem; padding:1rem; font-size:0.85rem;">
+                في آخر محطة من التداريب، لاحظت حصة بالمستوى الثالث قدمها زميل متدرب، تناولت السرد الشفهي من مشهد مصور، ودرس "جزم المضارع الصحيح"، وإنتاج كتابي عبر إتمام قصة من خلال كتابة مقطع الوسط. ومن بين ما ميز هذه الحصة توظيفي لمنصة "خطاط الصغار" التي صممتها في إطار مشروعي الشخصي، حيث ساهمت في تنشيط حصص الخط وتحفيز المتعلمين، خاصة وضع التتبع الذي استأثر باهتمامهم. واختتمت المحطة بأجواء امتنان وتقدير للسيد المدير والأستاذة المستقبلة والمتعلمين.
+            </div>
+        </div>
+    </div>
+
+    <!-- فضاءات التداريب -->
+    <div class="card reveal">
+        <div class="card-title">فضاءات التداريب الميدانية</div>
+        <div class="gallery-grid stagger-children" style="margin-top:1rem;">
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F3EB;</div>
+                <div class="gallery-label">المؤسسة التعليمية</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F9D1;&#x200D;&#x1F3EB;</div>
+                <div class="gallery-label">التفاعل مع المتعلمين</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F46F;</div>
+                <div class="gallery-label">العمل الجماعي</div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-icon">&#x1F4D0;</div>
+                <div class="gallery-label">الفضاء الدراسي</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- خلاصة -->
+    <div class="card reveal" style="margin-top:2rem;">
+        <div class="card-title">خلاصة تركيبية للتداريب الميدانية</div>
+        <div class="quote-block">
+            مكنتني هذه المحطات التسع من الوقوف على جوانب القوة ونقط التحسين في ممارستي. أبرز ما تعلمته: أهمية الجاهزية المهنية والتكيف مع الوضعيات الطارئة، والتمفصل بين التقويم والدعم، وتنويع صيغ التقويم، والحفاظ على مبدأ الانغماس اللغوي، والقدرة على تحليل الممارسات الصفية بشكل منهجي.
+        </div>
+    </div>
+</main>
+
+    <footer class="footer">
+        <p>الملف التراكمي الرقمي | فوج 4 | 2025-2026</p>
+    </footer>
+    <button class="back-to-top" id="backToTop">&uarr;</button>
+    <script src="script.js"></script>
+</body>
+</html>
